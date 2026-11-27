@@ -1,0 +1,44 @@
+{
+  "title": "Matt Olive Oil Cornbread",
+  "slug": "matt-olive-oil-cornbread",
+  "chapter": "4",
+  "tags": ["GF", "Heart healthy"],
+  "prep_time": null,
+  "photo": null,
+  "parts": [
+    {
+      "name": "Dry",
+      "ingredients": [
+        "1 cup Bob's 1-to-1 gluten-free flour",
+        "2 tbsp sugar",
+        "4 tsp baking powder",
+        "¾ tsp salt",
+        "½ cup cornmeal",
+        "½ cup ground polenta",
+        "3 tbsp fresh rosemary, finely chopped",
+        "2 tbsp Aleppo pepper"
+      ],
+      "steps": [
+        "Mix the flour, sugar, baking powder, and salt.",
+        "Stir in the cornmeal, polenta, rosemary, and Aleppo pepper."
+      ]
+    },
+    {
+      "name": "Wet",
+      "ingredients": [
+        "½ cup egg whites",
+        "¾ cup oat milk",
+        "¼ cup olive oil",
+        "extra olive oil, for the pan"
+      ],
+      "steps": [
+        "In a separate bowl, mix the egg whites, oat milk, and olive oil with a fork.",
+        "Pour the dry ingredients into the wet ingredients and fold together with a fork, no more than needed to remove the dry bits.",
+        "In an 8-inch cake pan, place a roughly 6-inch circle of parchment paper in the middle. Liberally pour olive oil around the edge and swirl the oil around to make sure the sides are well coated.",
+        "Pour the batter into the prepared pan and bake immediately, since the batter shouldn't sit out. Bake at 425°F for 20 to 25 minutes."
+      ]
+    }
+  ],
+  "variations": [],
+  "notes": []
+}
