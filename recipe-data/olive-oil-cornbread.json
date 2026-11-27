@@ -2,7 +2,10 @@
   "title": "Olive Oil Cornbread",
   "slug": "olive-oil-cornbread",
   "chapter": "4",
-  "tags": ["GF", "Heart healthy"],
+  "tags": [
+    "GF",
+    "Heart healthy"
+  ],
   "prep_time": null,
   "photo": null,
   "parts": [
@@ -19,8 +22,7 @@
         "2 tbsp Aleppo pepper"
       ],
       "steps": [
-        "Mix the flour, sugar, baking powder, and salt.",
-        "Stir in the cornmeal, polenta, rosemary, and Aleppo pepper."
+        "Mix the flour, sugar, baking powder, salt, cornmeal, polenta, rosemary, and Aleppo pepper."
       ]
     },
     {
